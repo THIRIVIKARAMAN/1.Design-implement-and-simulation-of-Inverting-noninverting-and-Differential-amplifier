@@ -89,7 +89,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1599" height="575" alt="image" src="https://github.com/user-attachments/assets/ffbac770-2b8f-4183-9d30-1b8aa051cef7" />
 
 **Graph:**
-<img width="1481" height="1600" alt="image" src="https://github.com/user-attachments/assets/04e25fff-1d72-4392-a181-31dad105dd2d" />
+<img width="700" alt="exp1-graph-inverting" src="exp1-graph-inverting.jpg" />
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
@@ -103,7 +103,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1600" height="336" alt="image" src="https://github.com/user-attachments/assets/92704498-c6e1-462d-8a20-d45e636038e3" />
 
 **Graph:**
-<img width="1600" height="1554" alt="image" src="https://github.com/user-attachments/assets/bf6736dc-1b43-4435-b3ea-a738f99ba46e" />
+<img width="700" alt="exp1-graph-noninverting" src="exp1-graph-noninverting.jpg" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
